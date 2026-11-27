@@ -1,6 +1,7 @@
 ---
 title: Maintaining Your Oil Boiler
-metaDescription: Water or air in your oil supply can clog nozzles and lock out the boiler. How to maintain your oil boiler and help it last longer.
+metaDescription: "Water in the tank, contaminated oil and blocked nozzles can lock out your boiler. How to look after your oil boiler and tank. TMG Plumbing, Waterford."
+seoTitle: "How to Maintain Your Oil Boiler | TMG Plumbing & Heating"
 publishDate: 2022-10-28
 excerpt: Oil is a fuel, that is not only extremely costly now but is also a fuel that can be easy contaminated. This can cause severe issues with your heating system.
 ---

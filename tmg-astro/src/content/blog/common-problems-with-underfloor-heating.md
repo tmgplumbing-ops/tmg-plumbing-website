@@ -1,7 +1,7 @@
 ---
 title: Common Problems with Underfloor Heating
-seoTitle: Common Problems With Underfloor Heating
-metaDescription: Underfloor heating not working properly? The most common problems, from cold patches to pump and manifold faults, and how to put them right.
+seoTitle: "Common Underfloor Heating Problems & Fixes | TMG Plumbing"
+metaDescription: "Cold zones, uneven heat or a system that has stopped working? The most common underfloor heating faults and what to do about them. TMG, Waterford."
 publishDate: 2023-03-23
 excerpt: While underfloor heating is generally a very reliable heating system, sometimes things go wrong and either your heating system is not working efficiently, or it stops working altogether.
 ---

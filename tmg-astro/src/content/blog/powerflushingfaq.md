@@ -1,9 +1,9 @@
 ---
 title: Power Flushing Heating Systems - Frequently Asked Questions
-metaDescription: 'Answers to common questions about power flushing radiators and underfloor heating: what it involves, why it is needed and the benefits.'
+metaDescription: "How long does a power flush take, does it work on underfloor heating and when do you need one? Answers from TMG Plumbing & Heating, Waterford."
 publishDate: 2022-01-28
 excerpt: All your frequently asked questions about power flushing your heating system, cleaning your central heating system, radiator flushing and flushing your underfloor heating system.
-seoTitle: 'Power Flushing Heating Systems: FAQs'
+seoTitle: "Power Flushing FAQs: Your Questions Answered | TMG Plumbing"
 ---
 ![](./images/powerflushingfaq-01.webp)
 

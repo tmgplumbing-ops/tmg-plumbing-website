@@ -35,7 +35,9 @@ const related = [
   ...others.filter((p) => categoryOf(p.slug).name !== category.name),
 ].slice(0, 3);
 const baseTitle = seoTitle ?? title;
-const pageTitle = baseTitle.length <= 35 ? `${baseTitle} | TMG Plumbing & Heating`
+// A seoTitle that already carries its own " | " brand suffix is used as written.
+const pageTitle = baseTitle.includes(' | ') ? baseTitle
+  : baseTitle.length <= 35 ? `${baseTitle} | TMG Plumbing & Heating`
   : baseTitle.length <= 54 ? `${baseTitle} | TMG` : baseTitle;
 ---
 <BaseLayout title={pageTitle} description={metaDescription}>

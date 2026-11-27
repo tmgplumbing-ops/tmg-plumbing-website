@@ -1,6 +1,7 @@
 ---
 title: Why Are My Radiators Not Heating Up?
-metaDescription: Radiators not heating up? The most common reasons, from trapped air and sludge to valve problems, and how to put them right.
+metaDescription: "Cold at the top, cold at the bottom or not heating at all? The common causes of cold radiators and what to try before you call a plumber. TMG, Waterford."
+seoTitle: "Radiators Not Heating Up? Causes & Fixes | TMG Plumbing"
 publishDate: 2024-03-06
 excerpt: When you find your radiators not heating up as they should, it can be both puzzling and frustrating, especially during the colder months when you rely on them the most.
 ---

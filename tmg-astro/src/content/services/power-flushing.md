@@ -1,8 +1,8 @@
 ---
 title: Power Flushing
 h1: Central heating power flushing
-seoTitle: Power Flushing Ireland | Central Heating Power Flush | TMG
-metaDescription: Central heating and radiator power flushing from TMG, plumbers and heating contractors in Waterford. Fixed price before we start. Call 051 577089.
+seoTitle: "Power Flushing in Waterford & South East | TMG Plumbing"
+metaDescription: "Professional power flushing removes sludge from radiators, pipes and underfloor heating. Serving Waterford, Wexford, Kilkenny and Tipperary. Call 051 577 089."
 heroSubheading: We remove the sludge, rust and limescale from radiators, pipework and underfloor heating, so your system heats evenly, quickly and for less.
 intro: Cold spots on radiators, slow heat-up times and rising energy bills are usually caused by sludge building up inside the heating system. As plumbers and heating contractors based in Waterford, TMG Plumbing & Heating Services has power flushed domestic and commercial heating systems across Waterford and the South East since 2006, restoring even heat and protecting boilers and heat pumps from avoidable wear.
 about:

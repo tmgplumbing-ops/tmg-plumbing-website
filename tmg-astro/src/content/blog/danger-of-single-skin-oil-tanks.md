@@ -1,6 +1,7 @@
 ---
 title: Danger of Single Skin Oil Tanks
-metaDescription: Single-skin oil tanks come with a one-year guarantee and little protection against leaks. Why a bunded oil tank is the safer choice.
+metaDescription: "Single skin oil tanks only come with a one-year guarantee, and a spill can be costly and hazardous. What to know before you replace your tank. TMG, Waterford."
+seoTitle: "Single Skin Oil Tanks: The Risks Explained | TMG Plumbing"
 publishDate: 2020-07-06
 excerpt: But did you know that single skin oil tanks only come with a one-year guarantee? That means that one year after your oil tank is installed you are not covered by the manufacturer if your tank fails and you have an oil spillage.
 ---

@@ -1,9 +1,9 @@
 ---
 title: 'The Complete Guide to Radiator Power Flushing: Everything You Need to Know'
-metaDescription: What is radiator power flushing, how does it work and why do you need your heating system power flushed?
+metaDescription: "What power flushing is, how it works and the signs your heating system needs one. A plain-English guide from TMG Plumbing & Heating in Waterford."
 publishDate: 2024-07-11
 excerpt: What is radiator power flushing, how does it work and why do you need your heating system power flushed?
-seoTitle: 'Radiator Power Flushing: The Complete Guide'
+seoTitle: "Radiator Power Flushing: The Complete Guide | TMG Plumbing"
 ---
 ![](./images/complete-guide-to-radiator-powerflushing-01.webp)
 

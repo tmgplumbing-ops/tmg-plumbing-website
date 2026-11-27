@@ -1,9 +1,9 @@
 ---
 title: 'Power Flushing vs. Other Radiator Cleaning Methods: Which is Best?'
-metaDescription: Power flushing or chemical flushing? How the main radiator cleaning methods compare and which is best for your heating system.
+metaDescription: "Power flushing, chemical flushing and other radiator cleaning methods compared: what each does and when to choose which. By TMG Plumbing & Heating."
 publishDate: 2024-09-03
 excerpt: When it comes to maintaining your heating system, ensuring that your radiators and underfloor heating systems are clean and efficient is crucial.
-seoTitle: Power Flushing vs Other Radiator Cleaning Methods
+seoTitle: "Power Flushing vs Chemical Flushing: Which Is Best? | TMG"
 ---
 ![](./images/power-flushing-vs-other-radiator-cleaning-methods-01.webp)
 

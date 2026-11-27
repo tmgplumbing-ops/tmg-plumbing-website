@@ -1,9 +1,9 @@
 ---
 title: 'Flushing Your Central Heating System: The Key to Efficient and Long-Lasting Performance'
-metaDescription: Cold spots and uneven heating? How flushing your central heating system restores efficiency and keeps it running reliably for longer.
+metaDescription: "Cold spots, noisy pipes or slow warm-up? Why flushing your central heating system matters and how a professional power flush works. TMG, Waterford."
 publishDate: 2024-05-23
 excerpt: Is your central heating system not performing as efficiently as it used to? Are you finding yourself constantly battling with cold spots and uneven heating in your home?
-seoTitle: Flushing Your Central Heating System
+seoTitle: "How to Flush a Central Heating System | TMG Plumbing"
 ---
 ![](./images/flushing-your-central-heating-system-01.webp)
 
