@@ -1,0 +1,98 @@
+---
+// Commercial enquiry form: Zoho CRM's own "Commercial enquiry" web form
+// (form 825275000009938018, EU data centre, created 28 Nov 2026), kept
+// verbatim in zoho/commercial-webform.html exactly as Zoho generated it.
+// Each commercial answer lands in its own Lead field in Zoho:
+//   LEADCF5 Site Name and Town, LEADCF6 System Type, LEADCF7 Volume or Plant
+//   Size, LEADCF8 Preferred Timing, LEADCF9 Shutdown or Access Notes.
+//
+// Only cosmetic changes are made below (label wording, hint text, hidden
+// title and "?" icon, placeholders); field names, hidden inputs and Zoho's
+// scripts are untouched. Brand styling comes from the global style block,
+// the same as the main form. If Zoho's form is ever changed, re-copy it
+// from Zoho (Webforms -> Commercial enquiry -> Embed) into that file.
+import raw from '../../zoho/commercial-webform.html?raw';
+interface Props { preselect?: string }
+const { preselect } = Astro.props;
+
+let html = raw
+  .split('font-size:12px').join('font-size:16px')
+  .split('font-size: 12px').join('font-size: 16px')
+  .replace("<div class='zcwf_title' style='max-width: 600px;color: black; font-family:Arial;'>Commercial enquiry</div>", '')
+  .replace("style='background-color: white;color: black;max-width: 600px;'", "style='background-color: #FFFFFF;color: #002050;max-width: 600px;'")
+  .replace(">Company<span", ">Organisation<span")
+  .replace(">Enquirying About<span", ">Enquiring About<span")
+  .replace(">issue or Objective<", ">Issue or objective<")
+  .replace(">Upload a File<", ">Upload photos or drawings<")
+  .replace("<p style='color:black;font-size:11px;padding-left:3px;'>File(s) size limit is 20MB.</p>",
+    "<p style='color: rgb(0, 32, 80); font-size: 11px; padding-left: 3px;' class='preFade'>Optional. Photos of the plant room, pipework or drawings help us scope the job. Up to 3 files, 20MB in total.</p>");
+---
+<Fragment set:html={html} />
+<p class="mx-auto text-xs text-navy/60 max-w-[600px] px-[31px]">
+  We use your details only to reply to your enquiry and, if you go ahead, to carry out the work. We won't add you to a mailing list.
+  See our <a href="/privacy-policy" class="underline hover:text-orange">privacy policy</a>.
+</p>
+<script is:inline define:vars={{ preselect: preselect ?? 'Power Flushing - Commercial' }}>
+  (function () {
+    var form = document.getElementById('webform825275000009938018');
+    if (!form) return;
+    var sel = document.getElementById('LEADCF3');
+    if (sel && [].some.call(sel.options, function (o) { return o.value === preselect; })) sel.value = preselect;
+    var ph = {
+      LEADCF5: "e.g. St Mary's, Clonmel",
+      LEADCF7: 'e.g. 3,000 litres',
+      LEADCF9: 'e.g. school holidays only',
+      Description: 'What is the problem, or what do you need done?',
+    };
+    Object.keys(ph).forEach(function (id) { var el = document.getElementById(id); if (el) el.placeholder = ph[id]; });
+    [].forEach.call(form.querySelectorAll('select option[value="-None-"]'), function (o) {
+      if (o.parentNode.id !== 'LEADCF3') o.textContent = 'Please choose';
+    });
+  })();
+</script>
+
+<style is:global>
+  /* Brand overrides — layered on top of Zoho's own inline styles above,
+     which load first in the DOM so these win on normal cascade order. */
+  #crmWebToEntityForm.zcwf_lblLeft {
+    padding: 0;
+    font-family: 'Work Sans', system-ui, sans-serif;
+  }
+  #crmWebToEntityForm .zcwf_col_lab label,
+  #crmWebToEntityForm .zcwf_col_lab {
+    font-family: 'Work Sans', system-ui, sans-serif !important;
+    color: #002050;
+  }
+  #crmWebToEntityForm .zcwf_col_fld input[type="text"],
+  #crmWebToEntityForm .zcwf_col_fld input[type="email"],
+  #crmWebToEntityForm .zcwf_col_fld textarea,
+  #crmWebToEntityForm .zcwf_col_fld_slt {
+    background: #F3F5F8 !important;
+    border: 1px solid rgba(0, 32, 80, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 10px 12px !important;
+  }
+  @media (max-width: 600px) {
+    #crmWebToEntityForm .zcwf_col_fld input[type="text"],
+    #crmWebToEntityForm .zcwf_col_fld textarea,
+    #crmWebToEntityForm .zcwf_col_fld_slt { width: 100% !important; }
+  }
+  #crmWebToEntityForm .formsubmit.zcwf_button {
+    background: #CE5600 !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-family: 'Work Sans', system-ui, sans-serif !important;
+    font-weight: 500;
+    padding: 10px 20px !important;
+    max-width: none !important;
+  }
+  #crmWebToEntityForm .formsubmit.zcwf_button:hover {
+    background: #A84600 !important;
+  }
+  #crmWebToEntityForm input[name="reset"] {
+    display: none;
+  }
+  #crmWebToEntityForm .zcwf_col_help span[title] {
+    display: none !important;
+  }
+</style>

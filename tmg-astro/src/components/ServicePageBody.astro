@@ -7,6 +7,7 @@ import { getEntry } from 'astro:content';
 import serviceNotices from '../data/service-notices.json';
 import { Image } from 'astro:assets';
 import QuoteForm from './QuoteForm.astro';
+import QuoteFormCommercial from './QuoteFormCommercial.astro';
 import ProductCards from './ProductCards.astro';
 import { servicePhotos, photos } from '../data/photos';
 import FlushDiagram from './diagrams/FlushDiagram.astro';
@@ -329,7 +330,9 @@ const related = await Promise.all(
     <div id="quote" class="scroll-mt-24 rounded-card border border-navy/10 bg-white p-6 md:p-8">
       <h2 class="text-xl font-medium text-navy">{formVariant === 'commercial' ? 'Request a site survey or quote' : 'Request a free quote'}</h2>
       <p class="mt-1 mb-4 text-navy/60 text-sm">{formVariant === 'commercial' ? "Tell us about the site and the system. Only the starred fields are required; the rest help us scope the job." : "Fill in your details and we'll get back to you as soon as we can."}</p>
-      <QuoteForm preselect={enquiry ?? (noticeSlug ? enquiryOption[noticeSlug] : undefined)} variant={formVariant} />
+      {formVariant === 'commercial'
+        ? <QuoteFormCommercial preselect={enquiry} />
+        : <QuoteForm preselect={enquiry ?? (noticeSlug ? enquiryOption[noticeSlug] : undefined)} />}
     </div>
   </div>
 
