@@ -1,0 +1,110 @@
+---
+// Domestic overview (added 28 Nov 2026). Mirrors the Commercial overview:
+// shared service-page template, with a grid of the home services in the
+// "after-hero" slot.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ServicePageBody from '../components/ServicePageBody.astro';
+import { Image } from 'astro:assets';
+import { servicePhotos, heroes } from '../data/photos';
+
+const services = [
+  { slug: 'power-flushing', name: 'Power flushing', desc: 'Clear sludge so every radiator heats evenly.', href: '/services/power-flushing' },
+  { slug: 'underfloor-heating', name: 'Underfloor heating', desc: 'Installation, servicing and loop-by-loop flushing.', href: '/services/underfloor-heating' },
+  { slug: 'leak-detection', name: 'Leak detection', desc: 'Find hidden leaks without tearing up floors.', href: '/services/leak-detection' },
+  { slug: 'demineralisation', name: 'Demineralisation', desc: 'Cleaner system water and longer system life.', href: '/services/demineralisation' },
+  { slug: 'oil-boiler-installs', name: 'Oil boiler installs', desc: 'New oil boilers and replacements.', href: '/services/oil-boiler-installs' },
+  { slug: 'heat-pumps', name: 'Heat pumps', desc: 'Air source heat pumps for new builds and renovations.', href: '/services/heat-pumps' },
+  { slug: 'plumbing-heating', name: 'Plumbing & heating', desc: 'General plumbing and heating work in your home.', href: '/services/plumbing-heating' },
+  { slug: 'drinking-water', name: 'Drinking water', desc: 'Softeners and filters for harder water.', href: '/services/drinking-water' },
+];
+
+const data = {
+  title: 'Domestic Plumbing & Heating',
+  h1: 'Domestic heating and plumbing services in Waterford and the South East',
+  heroSubheading:
+    'Power flushing, underfloor heating, leak detection, heat pumps and oil boilers for homes across Waterford, Wexford, Kilkenny, Tipperary and Carlow.',
+  intro:
+    "TMG Plumbing & Heating Services has been looking after heating systems in homes across the South East for over 20 years. Whether your radiators won't heat up, your underfloor heating has cold spots, you've a leak you can't find or you're replacing an old boiler, we'll tell you straight what your system needs and give you a fixed price before we start.",
+  about: {
+    heading: 'Heating specialists, not just plumbers',
+    paragraphs: [
+      "Most of our work is on heating systems: cleaning them, protecting the water inside them and installing new ones. That's why we carry professional power flushing, filtration, demineralising and thermal imaging equipment, and why we can usually find the real cause of a problem rather than just treating the symptom.",
+    ],
+  },
+  signsHeading: 'Signs your home heating needs attention',
+  signs: [
+    'Radiators cold at the bottom or in the middle',
+    'Some rooms never warm up properly',
+    'Banging, gurgling or kettling noises from the boiler',
+    'Black or brown water when you bleed a radiator',
+    'Underfloor heating with cold patches or slow to warm',
+    'A damp patch, a pressure drop or a water bill that jumps',
+  ],
+  stepsHeading: 'How we work',
+  steps: [
+    { title: 'Get in touch', body: 'Call, WhatsApp or send an enquiry with a few details and photos if you have them. We reply during office hours, Monday to Friday.' },
+    { title: 'Site visit', body: 'Where needed, we look at the system in person: boiler or heat pump, pipework, radiators or underfloor loops, and the system water.' },
+    { title: 'Fixed price', body: 'We tell you what the system needs and give you a fixed price before any work starts. No surprises.' },
+    { title: 'The work', body: 'We do the job tidily, with the right equipment, and keep you updated as we go.' },
+    { title: 'Check and handover', body: 'We test that everything is running as it should and talk you through what we did and how to keep it that way.' },
+  ],
+  benefitsHeading: 'Why homeowners choose TMG',
+  benefits: [
+    'Over 20 years working on heating systems across the South East',
+    'A fixed price before we start',
+    'Professional flushing, filtration and demineralising equipment',
+    'Thermal imaging to find leaks and blockages without guesswork',
+    'Tidy, respectful work in your home',
+    "Honest advice: we'll tell you if you don't need it",
+  ],
+  areas: {
+    heading: 'Areas we cover',
+    intro: 'Domestic work across the South East. Commercial work across Ireland.',
+    towns: ['Waterford', 'Wexford', 'Kilkenny', 'Tipperary', 'Carlow'],
+  },
+  faqs: [
+  { q: 'Which areas do you cover for domestic work?', a: 'We work in homes across Waterford, Wexford, Kilkenny, Tipperary and Carlow. Our commercial work covers the whole of Ireland.' },
+  { q: 'How much will the work cost?', a: 'It depends on the job and the system, so we give you a fixed price once we know what is needed, usually after a site visit. The quote is free and there is no obligation.' },
+  { q: 'When can I contact you?', a: 'Our office hours are Monday to Friday, 9am to 5:30pm. You can call us on 051 577 089, WhatsApp us on 087 717 5624, or send an enquiry through the website at any time and we will reply during office hours.' },
+],
+  reading: [
+    { title: 'Why are my radiators not working?', href: '/blog/why-are-my-radiators-not-working' },
+    { title: 'The complete guide to radiator power flushing', href: '/blog/complete-guide-to-radiator-powerflushing' },
+    { title: 'Does underfloor heating need to be serviced?', href: '/blog/does-underfloor-heating-need-to-be-serviced' },
+    { title: 'Maintaining your oil boiler', href: '/blog/maintaining-your-oil-boiler' },
+  ],
+  diagrams: [],
+  relatedServices: [],
+};
+
+
+---
+<BaseLayout
+  title="Domestic Heating Services Waterford & South East | TMG"
+  description="Power flushing, underfloor heating, leak detection, heat pumps and oil boilers for homes in Waterford and the South East. Call TMG on 051 577 089."
+>
+  <ServicePageBody
+    data={data}
+    photo={heroes.plumbing}
+    badges={['South East', '20+ years experience', 'Fixed price before we start']}
+    coverage="Domestic work in Waterford, Wexford, Kilkenny, Tipperary and Carlow. Commercial work across Ireland."
+  >
+    <section slot="after-hero" class="mx-auto max-w-6xl px-4 pt-12">
+      <h2 class="text-2xl font-medium text-navy mb-6">Our home services</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        {services.map((s) => (
+          <a href={s.href} class="group relative rounded-card overflow-hidden aspect-[4/3] bg-navy">
+            {servicePhotos[s.slug] && (
+              <Image src={servicePhotos[s.slug].hero.src} alt="" widths={[400, 700]} sizes="(min-width: 768px) 360px, 50vw" class="absolute inset-0 w-full h-full object-cover opacity-75 transition duration-300 group-hover:opacity-90 group-hover:scale-105" />
+            )}
+            <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
+            <div class="absolute left-4 bottom-4 right-4">
+              <p class="text-white font-medium">{s.name} →</p>
+              <p class="hidden sm:block text-white/75 text-sm mt-1">{s.desc}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+  </ServicePageBody>
+</BaseLayout>
