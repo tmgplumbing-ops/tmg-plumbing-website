@@ -9,6 +9,9 @@ Phone: 051 577 089 (office) / 087 717 5624 (mobile)
 Email: info@tmgplumbing.ie
 Address: Unit 17F, Six Cross Roads Business Park, Waterford, X91KV09
 
+## Domestic
+- Overview: /domestic
+
 ## Services
 - Power flushing: /services/power-flushing
 - Underfloor heating: /services/underfloor-heating
