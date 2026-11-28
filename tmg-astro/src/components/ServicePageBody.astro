@@ -45,8 +45,10 @@ interface Props {
   badges?: string[];
   // Sidebar quote wording; commercial pages quote after a site survey rather than a fixed price.
   quoteNote?: string;
+  // Commercial pages use the commercial version of the enquiry form.
+  formVariant?: 'commercial';
 }
-const { data, noticeSlug, photo, enquiry, coverage, badges, quoteNote } = Astro.props;
+const { data, noticeSlug, photo, enquiry, coverage, badges, quoteNote, formVariant } = Astro.props;
 const notice = noticeSlug ? serviceNotices[noticeSlug] : undefined;
 const pics = photo ? { hero: photo } : noticeSlug ? servicePhotos[noticeSlug] : undefined;
 // Diagrams: a page can list its own (`diagrams` in the content file); otherwise the service default.
@@ -144,7 +146,7 @@ const related = await Promise.all(
 
 <section class="mx-auto max-w-6xl px-4 py-12 grid md:grid-cols-[1fr_320px] gap-12">
   <!-- Main column -->
-  <div class="space-y-12">
+  <div class="space-y-12 min-w-0">
     <p class="text-navy/80 leading-relaxed text-lg">{data.intro}</p>
 
     {data.about && (
@@ -325,9 +327,9 @@ const related = await Promise.all(
     )}
 
     <div id="quote" class="scroll-mt-24 rounded-card border border-navy/10 bg-white p-6 md:p-8">
-      <h2 class="text-xl font-medium text-navy">Request a free quote</h2>
-      <p class="mt-1 mb-4 text-navy/60 text-sm">Fill in your details and we'll get back to you as soon as we can.</p>
-      <QuoteForm preselect={enquiry ?? (noticeSlug ? enquiryOption[noticeSlug] : undefined)} />
+      <h2 class="text-xl font-medium text-navy">{formVariant === 'commercial' ? 'Request a site survey or quote' : 'Request a free quote'}</h2>
+      <p class="mt-1 mb-4 text-navy/60 text-sm">{formVariant === 'commercial' ? "Tell us about the site and the system. Only the starred fields are required; the rest help us scope the job." : "Fill in your details and we'll get back to you as soon as we can."}</p>
+      <QuoteForm preselect={enquiry ?? (noticeSlug ? enquiryOption[noticeSlug] : undefined)} variant={formVariant} />
     </div>
   </div>
 

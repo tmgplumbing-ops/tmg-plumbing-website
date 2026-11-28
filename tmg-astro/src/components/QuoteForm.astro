@@ -27,8 +27,15 @@
 // Optional `preselect`: pre-fills the "Enquiring About" dropdown with one of
 // its existing option values (done by a separate script below; the Zoho
 // markup itself is untouched).
-interface Props { preselect?: string }
-const { preselect } = Astro.props;
+//
+// Optional `variant="commercial"` (added 28 Nov 2026): used on the commercial
+// pages. A separate script below relabels a few fields and adds commercial
+// questions (site, system type, size, timing). Those extra inputs have no
+// `name`, so Zoho never sees them directly; on submit their answers are
+// written into the existing Description field as a tidy summary, so the lead
+// arrives in Zoho through exactly the same tested form.
+interface Props { preselect?: string; variant?: 'commercial' }
+const { preselect, variant } = Astro.props;
 ---
 <div id="crmWebToEntityForm" class="zcwf_lblLeft crmWebToEntityForm" style="background-color: #FFFFFF;color: #002050;max-width: 600px;">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -277,6 +284,11 @@ const { preselect } = Astro.props;
     border-radius: 8px !important;
     padding: 10px 12px !important;
   }
+  @media (max-width: 600px) {
+    #crmWebToEntityForm .zcwf_col_fld input[type="text"],
+    #crmWebToEntityForm .zcwf_col_fld textarea,
+    #crmWebToEntityForm .zcwf_col_fld_slt { width: 100% !important; }
+  }
   #crmWebToEntityForm .formsubmit.zcwf_button {
     background: #CE5600 !important;
     border: none !important;
@@ -302,6 +314,77 @@ const { preselect } = Astro.props;
     (function () {
       var sel = document.getElementById('LEADCF3');
       if (sel && [].some.call(sel.options, function (o) { return o.value === preselect; })) sel.value = preselect;
+    })();
+  </script>
+)}
+
+{variant === 'commercial' && (
+  <script is:inline>
+    (function () {
+      var form = document.getElementById('webform825275000000611457');
+      if (!form) return;
+      var star = '<span style="color:red;">*</span>';
+      function setLabel(forId, html) {
+        var l = form.querySelector('label[for="' + forId + '"]');
+        if (l) l.innerHTML = html;
+      }
+      // Relabel existing Zoho fields (labels only; names and values unchanged).
+      setLabel('Company', 'Organisation' + star);
+      setLabel('Zip_Code', 'Site Eircode' + star);
+      setLabel('Description', 'Issue or objective');
+      var company = document.getElementById('Company');
+      if (company) company.required = true;
+      var desc = document.getElementById('Description');
+      if (!desc) return;
+      desc.placeholder = 'What is the problem, or what do you need done?';
+
+      // Extra rows are copies of Zoho's own rows (so they look identical),
+      // with the name removed so Zoho never receives them directly.
+      var textTpl = company && company.closest('.zcwf_row');
+      var selTpl = document.getElementById('LEADCF3') && document.getElementById('LEADCF3').closest('.zcwf_row');
+      function makeRow(tpl, id, label, kind, extra) {
+        var r = tpl.cloneNode(true);
+        r.classList.add('tmg-extra');
+        var l = r.querySelector('label'); l.setAttribute('for', id); l.textContent = label;
+        var f = r.querySelector(kind);
+        f.id = id; f.removeAttribute('name'); f.removeAttribute('aria-required'); f.removeAttribute('onchange'); f.required = false;
+        f.setAttribute('aria-label', label);
+        if (kind === 'input') { f.value = ''; f.placeholder = extra; f.maxLength = 200; }
+        else { f.innerHTML = extra.map(function (o) { return '<option value="' + o + '">' + (o || 'Please choose') + '</option>'; }).join(''); }
+        return r;
+      }
+      var systemOptions = ['', 'Heating (LTHW)', 'Chilled water (CHW)', 'Heating and chilled water', 'District heating / energy centre', 'Process or industrial loop', 'Domestic hot water', 'Other or not sure'];
+      var timingOptions = ['', 'As soon as possible', 'Within the next month', 'Planned shutdown or holiday', 'Next budget cycle', 'Just pricing for now'];
+      if (textTpl && selTpl) {
+        var descRow = desc.closest('.zcwf_row');
+        [
+          makeRow(textTpl, 'tmg_site', 'Site name and town', 'input', "e.g. St Mary's, Clonmel"),
+          makeRow(selTpl, 'tmg_system', 'System type', 'select', systemOptions),
+          makeRow(textTpl, 'tmg_size', 'Approx. system volume or plant size', 'input', 'e.g. 3,000 litres'),
+          makeRow(selTpl, 'tmg_timing', 'Preferred timing', 'select', timingOptions),
+          makeRow(textTpl, 'tmg_access', 'Shutdown window or access notes', 'input', 'e.g. school holidays only'),
+        ].forEach(function (r) { descRow.parentNode.insertBefore(r, descRow); });
+      }
+
+      var hint = form.querySelector('.preFade');
+      if (hint) hint.textContent = 'Optional. Photos of the plant room, pipework or drawings help us scope the job. Up to 3 files, 20MB in total.';
+
+      // Before Zoho's own submit handler runs (capture phase on the document),
+      // write the commercial answers into Description.
+      document.addEventListener('submit', function (e) {
+        if (e.target !== form) return;
+        if (desc.dataset.tmgOriginal === undefined) desc.dataset.tmgOriginal = desc.value;
+        var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
+        var lines = ['COMMERCIAL ENQUIRY (website)'];
+        [['Site', 'tmg_site'], ['System type', 'tmg_system'], ['Volume / plant size', 'tmg_size'], ['Timing', 'tmg_timing'], ['Shutdown / access', 'tmg_access']].forEach(function (f) {
+          if (v(f[1])) lines.push(f[0] + ': ' + v(f[1]));
+        });
+        var original = desc.dataset.tmgOriginal.trim();
+        if (original) lines.push('', 'Issue or objective:', original);
+        desc.value = lines.join('\n');
+      }, true);
+      // If the visitor edits the box again after a failed check, keep their own text.
+      desc.addEventListener('input', function () { delete desc.dataset.tmgOriginal; });
     })();
   </script>
 )}
