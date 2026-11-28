@@ -1,0 +1,24 @@
+# Rebuilds the live site once a day so new Google reviews appear on their own
+# (the reviews are fetched at build time). Calls a Vercel Deploy Hook stored as
+# the repository secret VERCEL_DEPLOY_HOOK. Added 28 Nov 2026.
+name: Daily rebuild
+
+on:
+  schedule:
+    - cron: '17 4 * * *' # every day at about 04:17 UTC (4am Irish winter time)
+  workflow_dispatch: # also allows a manual run from the Actions tab
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel production build
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "VERCEL_DEPLOY_HOOK secret not set yet, skipping."
+            exit 0
+          fi
+          curl -fsS -X POST "$HOOK"
+          echo "Rebuild requested."
