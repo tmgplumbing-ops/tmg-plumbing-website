@@ -12,7 +12,9 @@ interface Props {
   canonical?: string; // absolute URL — set on local SEO pages to point at the parent service page
 }
 const { title, description, canonical, noindex } = Astro.props;
-const canonicalURL = canonical ?? new URL(Astro.url.pathname, Astro.site).toString();
+// Canonical without a trailing slash (home stays '/'), matching how pages are linked.
+const canonicalPath = Astro.url.pathname.length > 1 ? Astro.url.pathname.replace(/\/+$/, '') : '/';
+const canonicalURL = canonical ?? new URL(canonicalPath, Astro.site).toString();
 
 const GTM_ID = 'GTM-5BF7S236';
 ---
