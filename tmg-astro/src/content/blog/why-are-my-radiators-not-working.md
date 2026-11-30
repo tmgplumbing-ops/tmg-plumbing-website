@@ -5,11 +5,11 @@ seoTitle: "Radiators Not Heating Up? Causes & Fixes | TMG Plumbing"
 publishDate: 2024-03-06
 excerpt: When you find your radiators not heating up as they should, it can be both puzzling and frustrating, especially during the colder months when you rely on them the most.
 ---
-![](./images/why-are-my-radiators-not-working-01.webp)
+![Why Are My Radiators Not Heating Up](./images/why-are-my-radiators-not-working-01.webp)
 
 When you find your radiators not heating up as they should, it can be both puzzling and frustrating, especially during the colder months when you rely on them the most. There are several common reasons why your radiators may not be working efficiently, and thankfully, most of these issues can be resolved with some basic troubleshooting and remedial work. Below are some of the most frequent causes for radiators not heating up and some practical solutions to help you restore heat to your home.
 
-![](./images/why-are-my-radiators-not-working-02.webp)
+![Trapped Air in the Radiator](./images/why-are-my-radiators-not-working-02.webp)
 
 ### 1. Trapped Air in the Radiator
 
@@ -19,7 +19,7 @@ One of the most common reasons for a radiator not heating up properly is trapped
 
 Bleeding your radiators is a simple solution. Use a radiator key to open the bleed valve slightly until you hear the hiss of escaping air. Once water starts to dribble out, close the valve. This should allow hot water to circulate through the entire radiator.
 
-![](./images/why-are-my-radiators-not-working-03.webp)
+![Thermostatic Radiator Valve Issues](./images/why-are-my-radiators-not-working-03.webp)
 
 ### 2. Thermostatic Radiator Valve Issues
 
@@ -29,7 +29,7 @@ Thermostatic Radiator Valves (TRVs) allow you to control the temperature of indi
 
 Try to free the valve by gently turning it back and forth. If this doesn't work, you may need to remove the TRV head to check if the pin is stuck and gently free it. If you're not comfortable doing this, it might be time to call a professional.
 
-![](./images/why-are-my-radiators-not-working-04.webp)
+![System Needs Balancing](./images/why-are-my-radiators-not-working-04.webp)
 
 ### 3. System Needs Balancing
 
@@ -39,7 +39,7 @@ If radiators further away from your boiler are cold while those closer are hot, 
 
 Balancing radiators usually requires adjusting the lockshield valve (found under a plastic or metal cap on one end of the radiator) to regulate the flow of water. It can be a bit of a trial-and-error process and might require a bit of patience or professional assistance.
 
-![](./images/why-are-my-radiators-not-working-05.webp)
+![Blocked Pipes or Radiators](./images/why-are-my-radiators-not-working-05.webp)
 
 ### 4. Blocked Pipes or Radiators
 
@@ -49,7 +49,7 @@ Over time, sludge can build up in your heating system, leading to blocked pipes 
 
 Flushing your system can remove this build-up. A chemical flush involves adding a chemical cleaner to your system to break down the sludge, which is then flushed out with water. For severe blockages, a power flush, which uses high-pressure water to clear the system, might be necessary. These procedures are best left to professionals.
 
-![](./images/why-are-my-radiators-not-working-06.webp)
+![Boiler Issues](./images/why-are-my-radiators-not-working-06.webp)
 
 ### 5. Boiler Issues
 

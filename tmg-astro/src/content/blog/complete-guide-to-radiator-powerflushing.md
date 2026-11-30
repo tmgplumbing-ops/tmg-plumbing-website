@@ -5,7 +5,7 @@ publishDate: 2024-07-11
 excerpt: What is radiator power flushing, how does it work and why do you need your heating system power flushed?
 seoTitle: "Radiator Power Flushing: The Complete Guide | TMG Plumbing"
 ---
-![](./images/complete-guide-to-radiator-powerflushing-01.webp)
+![What is Radiator Power Flushing](./images/complete-guide-to-radiator-powerflushing-01.webp)
 
 ### What is Radiator Power Flushing?
 

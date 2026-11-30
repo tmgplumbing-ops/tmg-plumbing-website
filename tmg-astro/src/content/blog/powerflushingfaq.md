@@ -5,7 +5,7 @@ publishDate: 2022-01-28
 excerpt: All your frequently asked questions about power flushing your heating system, cleaning your central heating system, radiator flushing and flushing your underfloor heating system.
 seoTitle: "Power Flushing FAQs: Your Questions Answered | TMG Plumbing"
 ---
-![](./images/powerflushingfaq-01.webp)
+![What is power flushing](./images/powerflushingfaq-01.webp)
 
 ## What is power flushing?
 
@@ -21,7 +21,7 @@ Power flushing your central heating system or underfloor heating system cleans o
 
 Power flushing your heating system is an effective way of cleaning your central heating system with radiators or underfloor heating system removing cold spots and blockages and helping your entire heating system to run more efficiently and effectively. However, if a part of your heating system is broken or not working, powerflushing will not fix that. This will have to be fixed additionally
 
-![](./images/powerflushingfaq-02.webp)
+![How does power flushing work](./images/powerflushingfaq-02.webp)
 
 ## How does power flushing work?
 

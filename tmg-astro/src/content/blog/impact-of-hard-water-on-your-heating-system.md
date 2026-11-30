@@ -5,7 +5,7 @@ publishDate: 2024-08-23
 excerpt: An exploration of how hard water affects your heating system and how power flushing can help mitigate these issues.
 seoTitle: How Hard Water Affects Your Heating System
 ---
-![](./images/impact-of-hard-water-on-your-heating-system-01.webp)
+![Understanding Water Hardness and Its Impact on Your Heating System](./images/impact-of-hard-water-on-your-heating-system-01.webp)
 
 When it comes to maintaining your home, office or commercial building’s heating system, one of the most significant factors often overlooked is the quality of the water circulating within it. If you live or work in an area with hard water, understanding how it affects your heating system is crucial for avoiding costly repairs and ensuring efficient operation. In this blog, we'll explore the impact of hard water on your heating system, focusing on the role of limescale, and how power flushing can help maintain system health. We will also explain long term solutions to get the longest possible time from your heating system.
 

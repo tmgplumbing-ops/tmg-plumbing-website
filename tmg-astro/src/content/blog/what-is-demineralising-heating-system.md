@@ -5,7 +5,7 @@ publishDate: 2024-10-24
 excerpt: Demineralising a heating system is the process of removing minerals such as calcium, magnesium, and other dissolved solids from the water that circulates within the system.
 seoTitle: What Is Demineralising a Heating System?
 ---
-![](./images/what-is-demineralising-heating-system-01.webp)
+![How Is Demineralisation Done](./images/what-is-demineralising-heating-system-01.webp)
 
 Demineralising a heating system is the process of removing minerals such as calcium, magnesium, and other dissolved solids from the water that circulates within the system. These minerals, if left untreated, can accumulate and lead to scale build-up within pipes, boilers, and heat exchangers, reducing the efficiency of the system and potentially causing damage over time. The aim of demineralisation is to maintain optimal water quality, ensuring the heating system operates smoothly, efficiently, and with a longer lifespan.
 
@@ -17,7 +17,7 @@ Demineralisation of a heating system typically involves the use of demineralisin
 2. **Demineralising Cartridges**: Often connected to refill stations, these cartridges provide an easy-to-use solution for keeping heating systems free from scale-causing minerals. They are simple to replace and provide an efficient way to control the mineral content in heating systems.
 3. **Refill Stations**: These systems work alongside demineralising cartridges to refill the heating system with treated water. The process ensures that the water being added to the system meets the required standards for mineral content, preventing the introduction of new contaminants.
 
-![](./images/what-is-demineralising-heating-system-02.webp)
+![What Is a Heating Water Regulator](./images/what-is-demineralising-heating-system-02.webp)
 
 ## What Is a Heating Water Regulator?
 
@@ -25,7 +25,7 @@ A heating water regulator is a unit fitted permanently to a heating system to pr
 
 Fitted after a power flush and demineralisation, a heating water regulator helps keep the system water in the condition the work left it in. It is especially useful in systems that are topped up regularly, where fresh water would otherwise bring in more oxygen.
 
-![](./images/what-is-demineralising-heating-system-03.webp)
+![What Is a Refill Station](./images/what-is-demineralising-heating-system-03.webp)
 
 ## What Is a Refill Station?
 
@@ -33,7 +33,7 @@ A refill station is a device used to add water to a heating system, ensuring tha
 
 Refill stations are essential for maintaining the correct water levels within the system, which is crucial for maintaining consistent pressure and avoiding any interruptions in the heating process. These stations are designed to be simple to use and ensure that the water being introduced into the system will not contribute to scaling or corrosion.
 
-![](./images/what-is-demineralising-heating-system-04.webp)
+![Benefits of Demineralising a Heating System](./images/what-is-demineralising-heating-system-04.webp)
 
 ## Benefits of Demineralising a Heating System
 

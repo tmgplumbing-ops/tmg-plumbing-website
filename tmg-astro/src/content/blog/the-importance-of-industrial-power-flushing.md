@@ -5,7 +5,7 @@ publishDate: 2024-11-15
 excerpt: Heating systems, particularly in industrial and commercial settings, work under heavy demands. Over time, these systems accumulate dirt, sludge, rust, and other mineral deposits, significantly reducing efficiency and risking costly repairs.
 seoTitle: 'Industrial Power Flushing: Why It Matters'
 ---
-![](./images/the-importance-of-industrial-power-flushing-01.webp)
+![What is Industrial Power Flushing](./images/the-importance-of-industrial-power-flushing-01.webp)
 
 Heating systems, particularly in industrial and commercial settings, work under heavy demands. Over time, these systems accumulate dirt, sludge, rust, and other mineral deposits, significantly reducing efficiency and risking costly repairs. TMG Plumbing specializes in [**Industrial Power Flushing**](/commercial/industrial), a solution designed to restore the health of your heating systems and ensure optimal performance.
 
@@ -42,7 +42,7 @@ Several signs indicate that your industrial heating system may need power flushi
 - Slow warming of the heating system
 - Frequent breakdowns or pump failures
 
-![](./images/the-importance-of-industrial-power-flushing-02.webp)
+![Why Choose TMG Plumbing for Industrial Power Flushing](./images/the-importance-of-industrial-power-flushing-02.webp)
 
 ## Why Choose TMG Plumbing for Industrial Power Flushing?
 

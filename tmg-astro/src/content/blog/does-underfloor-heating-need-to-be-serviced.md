@@ -4,7 +4,7 @@ metaDescription: Yes, underfloor heating needs servicing. Why it matters, how of
 publishDate: 2025-02-20
 excerpt: Underfloor heating is an increasingly popular choice for homes and businesses, offering efficient warmth and improved comfort.
 ---
-![](./images/does-underfloor-heating-need-to-be-serviced-01.webp)
+![Why Underfloor Heating Needs Servicing](./images/does-underfloor-heating-need-to-be-serviced-01.webp)
 
 Underfloor heating has become an increasingly popular choice for homes and businesses, offering efficient warmth and improved comfort. However, like any heating system, it requires regular maintenance to ensure optimal performance and longevity. A common question that arises is: does underfloor heating need to be serviced? The answer is yes, and in this article, we’ll explore why servicing is essential, how often it should be done, and why flushing the system is a critical part of maintenance.
 

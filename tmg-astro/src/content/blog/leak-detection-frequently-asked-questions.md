@@ -4,7 +4,7 @@ metaDescription: Losing pressure in your water supply or heating system? Answers
 publishDate: 2023-07-28
 excerpt: Have you recently noticed a drop in pressure to your water supply or your heating system? Is your heating system not working efficiently or do you keep having to top up the water in your heating system?
 ---
-![](./images/leak-detection-frequently-asked-questions-01.webp)
+![Leak Detection - Frequently Asked Questions](./images/leak-detection-frequently-asked-questions-01.webp)
 
 Have you recently noticed a drop in pressure to your water supply or your heating system? Is your heating system not working efficiently or do you keep having to top up the water in your heating system? This may indicate a leak on your water supply or on your heating system.
 
@@ -18,7 +18,7 @@ Leak detection is the process of identifying and locating leaks or seepages in v
 
 Common types of leaks include water leaks in plumbing systems and leaks on water mains pipe work.
 
-![](./images/leak-detection-frequently-asked-questions-02.webp)
+![What causes leaks](./images/leak-detection-frequently-asked-questions-02.webp)
 
 ## What causes leaks?
 

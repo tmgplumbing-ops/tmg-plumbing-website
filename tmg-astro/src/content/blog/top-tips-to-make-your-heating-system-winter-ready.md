@@ -5,13 +5,13 @@ metaDescription: Our top tips to get your radiators or underfloor heating ready 
 publishDate: 2023-09-28
 excerpt: Winter is just around the corner, and for many of us, this means cosy nights by the fireplace and keeping warm indoors.
 ---
-![](./images/top-tips-to-make-your-heating-system-winter-ready-01.webp)
+![Top Tips to Make Your Heating System Winter Ready!](./images/top-tips-to-make-your-heating-system-winter-ready-01.webp)
 
 Winter is just around the corner, and for many of us, this means cosy nights by the fireplace and keeping warm indoors. But for your home's heating system, it means a period of hard work to keep you and your loved ones warm. TMG Plumbing is here with our top tips to ensure your heating system, be it radiators or underfloor heating, works smoothly throughout the chilly season.
 
 As we all know, regular maintenance is the key to prolonging the lifespan and efficiency of any system, and your heating is no exception. Our clients, can all attest to the difference a well-maintained heating system makes. So, here we go!
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-02.webp)
+![Check and Bleed Your Radiators](./images/top-tips-to-make-your-heating-system-winter-ready-02.webp)
 
 ## 1. Check and Bleed Your Radiators
 
@@ -19,7 +19,7 @@ As we all know, regular maintenance is the key to prolonging the lifespan and ef
 
 - *Action*: Use a radiator key to bleed them. Open the valve slowly and when water starts to drip, close it. This process releases trapped air, allowing the radiator to heat up efficiently.
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-03.webp)
+![Regular Maintenance of Underfloor Heating](./images/top-tips-to-make-your-heating-system-winter-ready-03.webp)
 
 ## 2. Regular Maintenance of Underfloor Heating
 
@@ -27,7 +27,7 @@ As we all know, regular maintenance is the key to prolonging the lifespan and ef
 
 - *Action*: Ensure to bleed the system and regularly check for any signs of damage or wear.
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-04.webp)
+![Oil Boiler Check](./images/top-tips-to-make-your-heating-system-winter-ready-04.webp)
 
 ## 3. Oil Boiler Check
 
@@ -35,7 +35,7 @@ As we all know, regular maintenance is the key to prolonging the lifespan and ef
 
 - *Action*: Schedule an annual service. This will involve cleaning out any sediment and checking the system for potential issues.
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-05.webp)
+![Inspect Your Heat Pump](./images/top-tips-to-make-your-heating-system-winter-ready-05.webp)
 
 ## 4. Inspect Your Heat Pump
 
@@ -43,7 +43,7 @@ As we all know, regular maintenance is the key to prolonging the lifespan and ef
 
 - *Action*: Check for any signs of frost or ice. If you see a build-up, switch off the pump and call a professional.
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-06.webp)
+![Thermostat Settings](./images/top-tips-to-make-your-heating-system-winter-ready-06.webp)
 
 ## 5. Thermostat Settings
 
@@ -51,7 +51,7 @@ As we all know, regular maintenance is the key to prolonging the lifespan and ef
 
 - *Action*: Set your thermostat to a comfortable temperature and use programmable settings for when you're out.
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-07.webp)
+![Clear External Vents](./images/top-tips-to-make-your-heating-system-winter-ready-07.webp)
 
 ## 6. Clear External Vents
 
@@ -59,7 +59,7 @@ As we all know, regular maintenance is the key to prolonging the lifespan and ef
 
 - *Action*: Ensure that all external vents are free from leaves, snow, or any other obstructions.
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-08.webp)
+![Insulate Pipes](./images/top-tips-to-make-your-heating-system-winter-ready-08.webp)
 
 ## 7. Insulate Pipes
 
@@ -67,7 +67,7 @@ As we all know, regular maintenance is the key to prolonging the lifespan and ef
 
 - *Action*: Insulate any exposed pipes, especially those outside or in unheated areas of your home.
 
-![](./images/top-tips-to-make-your-heating-system-winter-ready-09.webp)
+![Check for Draughts](./images/top-tips-to-make-your-heating-system-winter-ready-09.webp)
 
 ## 8. Check for Draughts
 

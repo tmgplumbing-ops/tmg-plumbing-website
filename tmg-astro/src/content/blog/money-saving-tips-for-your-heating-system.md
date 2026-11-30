@@ -9,13 +9,13 @@ excerpt: Heating has always accounted for a large part of our expenses. With oil
 
 Heating and hot water has always accounted for a large part of our household expenses. With oil, gas and electricity costs at an all time high, now more than ever, we need to find ways to make our heating systems more efficient and our money stretch further. Even just some small adjustments can help to lower your bills by a significant amount. The following are some of our tips and advice to help you run your heating system more efficiently.
 
-![](./images/money-saving-tips-for-your-heating-system-02.webp)
+![Update your boiler](./images/money-saving-tips-for-your-heating-system-02.webp)
 
 #### 1. Update your boiler
 
 Old boilers can cost more to run than new boilers and are less efficient. Older oil boilers tend to be only 60% to 70% efficient and will decrease in efficiency as they age. New boilers are between 85% and 95% efficiency with condensing boilers being the most efficient so it is worth taking a look to see how old your boiler is and if you can afford to replace your boiler.
 
-![](./images/money-saving-tips-for-your-heating-system-03.webp)
+![Update your heating controls](./images/money-saving-tips-for-your-heating-system-03.webp)
 
 #### 2. Update your heating controls
 
@@ -27,21 +27,21 @@ If you can’t afford to replace your boiler or decide that your boiler does not
 - Thermostatic radiator valves (TRVs) - allows you to turn on and off individual radiators and adjust the temperature according to the room
 - Smart thermostats - allows you to control turning on and off your heating system remotely and adjust the temperature of your heating system.
 
-SEAI are now offering a grant for household to upgrade their heating controls of up to €700 - to find you more information on this click on [SEAI](https://www.seai.ie/grants/home-energy-grants/heating-upgrade-grants/)
+SEAI are now offering a grant for household to upgrade their heating controls of up to €700 - to find more information, see the [SEAI heating controls grant page](https://www.seai.ie/grants/home-energy-grants/individual-grants/heating-upgrade-grants)
 
-![](./images/money-saving-tips-for-your-heating-system-04.webp)
+![Set your boiler correctly](./images/money-saving-tips-for-your-heating-system-04.webp)
 
 #### 3. Set your boiler correctly
 
 During the winter your boiler should be on the highest setting. At warmer times of the year your boiler temperature can be lowered. Otherwise it is heating water up to a higher temperature than necessary which will waste energy. See your boiler manufacturers instruction manual for more details.
 
-![](./images/money-saving-tips-for-your-heating-system-05.webp)
+![Zone your heating system](./images/money-saving-tips-for-your-heating-system-05.webp)
 
 #### 4. Zone your heating system
 
 In newer houses, a zoning system is used where separate heating circuits can be controlled by different room thermostats and timers. Usually this means that the living area, bedroom area and hot water are on separate zones and can be turn on and off, up or down individually so the whole house does not need to be heated at once if not needed. This can also be installed in older houses. By zoning your heating system, you have much more control over when and how long an area needs to be heated or how high the temperature needs to be.
 
-![](./images/money-saving-tips-for-your-heating-system-06.webp)
+![Programme your heating system](./images/money-saving-tips-for-your-heating-system-06.webp)
 
 #### 5. Programme your heating system
 
@@ -53,19 +53,19 @@ By timing or programming your boiler, you have much more control over when you n
 
 According to Electric Ireland, by turning down your room thermostats just one degree, you can save up to 3% off your energy bill. Usually living areas are set to a temperature of 21 degrees and bedroom areas are set to 18 degrees. It makes sense that the lower the temperature, the less energy you use. Room thermostats need a free flow of air to work properly so do not cover them up and it is best to have the thermostat installed in a room you use all the time instead of a less used area on your house so you can judge accurately the temperature that is right for you.
 
-![](./images/money-saving-tips-for-your-heating-system-08.webp)
+![Set your thermostatic radiator valves correctly](./images/money-saving-tips-for-your-heating-system-08.webp)
 
 #### 7. Set your thermostatic radiator valves correctly
 
 Your TRVs allow you to set the temperature of the radiators and the room up or down. These work very well in rooms that are seldom or very rarely used in the house. The radiators in these rooms can be turned off or down low so that the boiler does not have to work so hard to heat up every room but only the ones that you use on a regular basis.
 
-![](./images/money-saving-tips-for-your-heating-system-09.webp)
+![Balance your heating system](./images/money-saving-tips-for-your-heating-system-09.webp)
 
 #### 8. Balance your heating system
 
 If your heating system is not balanced properly you could be over heating one area which you rarely use to get the correct temperature in another area that you use all the time. this makes your heating system less efficient. By balancing your radiators you are getting the correct temperature to the right areas, therefore spending less money heating your home. If you have installed a new boiler, make sure your installer balances your heating system also.
 
-![](./images/money-saving-tips-for-your-heating-system-10.webp)
+![Clean your heating system](./images/money-saving-tips-for-your-heating-system-10.webp)
 
 #### 9. Clean your heating system
 
@@ -77,15 +77,15 @@ Your heating system may need to be power-flushed. To find out more about this se
 
 [Power Flushing Heating Systems - Frequently Asked Questions](/blog/powerflushingfaq)
 
-![](./images/money-saving-tips-for-your-heating-system-11.webp)
+![Install an energy efficient heating system](./images/money-saving-tips-for-your-heating-system-11.webp)
 
 #### 10. Install an energy efficient heating system
 
-All new houses must have heat pumps installed instead of gas or oil boilers. However, there is also a growing move to switching out existing boilers for heat pumps. While this is not always straight forward, the SEAI are now giving grants towards helping home owners to make this switch which you can find out more about [here](https://www.seai.ie/grants/home-energy-grants/heat-pump-systems/).
+All new houses must have heat pumps installed instead of gas or oil boilers. However, there is also a growing move to switching out existing boilers for heat pumps. While this is not always straight forward, the SEAI are now giving grants towards helping home owners to make this switch which you can find out more about on the [SEAI heat pump grants page](https://www.seai.ie/grants/home-energy-grants/individual-grants/heat-pump-systems).
 
 If you would like to learn more about heat pumps go to our blog [Heat Pumps - Frequently Asked Questions](/blog/heatpumpsfaq)
 
-![](./images/money-saving-tips-for-your-heating-system-12.webp)
+![Simple things make all the difference](./images/money-saving-tips-for-your-heating-system-12.webp)
 
 #### 11. Simple things make all the difference
 

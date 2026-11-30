@@ -5,7 +5,7 @@ metaDescription: How home heating systems work, and the role power flushing play
 publishDate: 2023-12-18
 excerpt: Heating systems in our homes are integral to our comfort, especially during the colder months. However, not everyone is familiar with how these systems work and the importance of maintenance for optimal efficiency.
 ---
-![](./images/how-heating-systems-work-01.webp)
+![The Basics of Home Heating Systems](./images/how-heating-systems-work-01.webp)
 
 Heating systems in our homes are integral to our comfort, especially during the colder months. However, not everyone is familiar with how these systems work and the importance of maintenance for optimal efficiency. This blog aims to explain the technical aspects of home heating systems and the role power flushing for radiators and underfloor heating plays in the maintenance of these heating systems.
 
@@ -32,7 +32,7 @@ How Power Flushing Works:
 
 Infra red camera showing that the radiator is only heating at the very top as the rest is filled with sludge. This means the boiler is working hard and very inefficiently to try to heat a room with blocked radiators. Power flushing your heating system will remove any of the sludge built up in the radiators.
 
-![](./images/how-heating-systems-work-03.webp)
+![Clean Radiator](./images/how-heating-systems-work-03.webp)
 
 #### Clean Radiator
 
@@ -56,13 +56,13 @@ Just like radiators, underfloor heating systems require maintenance to function 
 
 Power flushing is an essential maintenance procedure for underfloor heating systems, just as it is for traditional radiator systems. In underfloor heating, the network of pipes beneath the floor can accumulate debris and sludge over time. This build-up can lead to uneven heating, reduced efficiency, and potential damage to the system. Power flushing in this context involves circulating a high-strength cleansing fluid through the pipes at high pressure. This process effectively removes any build-up, ensuring the smooth and efficient flow of water. The result is a more evenly heated space, increased system efficiency, and potentially lower energy costs, as the heating system operates optimally with less strain and energy consumption. Regular power flushing is a proactive step in maintaining the health and efficiency of an underfloor heating system.
 
-![](./images/how-heating-systems-work-04.webp)
+![Underfloor Heating Not Working Correctly](./images/how-heating-systems-work-04.webp)
 
 #### Underfloor Heating Not Working Correctly
 
 Infra red camera showing underfloor heating pipework not working correctly due to air and sludge blockages.
 
-![](./images/how-heating-systems-work-05.webp)
+![Underfloor Heating Working Correctly](./images/how-heating-systems-work-05.webp)
 
 #### Underfloor Heating Working Correctly
 

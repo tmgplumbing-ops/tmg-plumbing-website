@@ -5,7 +5,7 @@ seoTitle: "How to Maintain Your Oil Boiler | TMG Plumbing & Heating"
 publishDate: 2022-10-28
 excerpt: Oil is a fuel, that is not only extremely costly now but is also a fuel that can be easy contaminated. This can cause severe issues with your heating system.
 ---
-![](./images/maintaining-your-oil-boiler-01.webp)
+![Annual Service](./images/maintaining-your-oil-boiler-01.webp)
 
 Oil is a fuel, that is not only extremely costly now but is also a fuel that can be easy contaminated. This can cause severe issues with your heating system. Water in your oil tank can cause the oil to congeal and clog the nozzles. Frozen water or air will block the oil line and lock out the boiler. So what do you need to do to maintain and prolong the life of your oil fired boiler?
 
@@ -23,7 +23,7 @@ OFTEC recommends that oil fired boilers, tanks and equipment are serviced at lea
 
 The boiler works properly and efficiency when it burns the oil cleanly. When the boiler achieves ‘complete combustion’, the boiler get the most energy from the fuel. If the burner, fan, baffles etc are dirty and sooted then ‘incomplete combustion’ will occur, which means not all of the energy from the fuel is transferred to your heating system. This leads to waste fuel products – soot - building up inside the boiler and reducing the efficiency further.
 
-![](./images/maintaining-your-oil-boiler-02.webp)
+![Boiler Checks and Cleaning](./images/maintaining-your-oil-boiler-02.webp)
 
 #### Boiler Checks and Cleaning
 
@@ -34,7 +34,7 @@ The boiler works properly and efficiency when it burns the oil cleanly. When the
 - Remove, clean and replace turbulators
 - Check combustion levels after cleaning
 
-![](./images/maintaining-your-oil-boiler-03.webp)
+![Tank and System Check](./images/maintaining-your-oil-boiler-03.webp)
 
 #### Tank and System Check
 
@@ -53,7 +53,7 @@ For more information on why we recommend replacing your single skin oil tank wit
 
 You can do your own checks throughout year to ensure the system is well maintained and running efficiently:
 
-![](./images/maintaining-your-oil-boiler-04.webp)
+![Tank Checks](./images/maintaining-your-oil-boiler-04.webp)
 
 #### Tank Checks
 
@@ -70,7 +70,7 @@ Check there are no signs of corrosion on a metal tank or bulging on a plastic ta
 - Check all of the visible oil line for leaks
 - Fit a tank monitor to be alerted to any sudden drops in oil which may be the result of a leak
 
-![](./images/maintaining-your-oil-boiler-05.webp)
+![Checking for Water Ingress](./images/maintaining-your-oil-boiler-05.webp)
 
 #### Checking for Water Ingress
 

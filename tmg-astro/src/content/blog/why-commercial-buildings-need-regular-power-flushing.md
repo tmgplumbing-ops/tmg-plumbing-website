@@ -4,7 +4,7 @@ metaDescription: Why hotels, offices and schools need regular power flushing to 
 publishDate: 2025-04-04
 excerpt: At TMG Plumbing & Heating Services, we understand how vital a reliable heating system is for commercial spaces like hotels, offices, and schools.
 ---
-![](./images/why-commercial-buildings-need-regular-power-flushing-01.webp)
+![Keep Your Heating System Running Smoothly: Power Flushing for Commercial Buildings](./images/why-commercial-buildings-need-regular-power-flushing-01.webp)
 
 ### Keep Your Heating System Running Smoothly: Power Flushing for Commercial Buildings
 
