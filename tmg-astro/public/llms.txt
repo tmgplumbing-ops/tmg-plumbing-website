@@ -10,29 +10,42 @@ Email: info@tmgplumbing.ie
 Address: Unit 17F, Six Cross Roads Business Park, Waterford, X91KV09
 
 ## Domestic
-- Overview: /domestic
+- [Overview](https://www.tmgplumbing.ie/domestic)
 
 ## Services
-- Power flushing: /services/power-flushing
-- Underfloor heating: /services/underfloor-heating
-- Heat pumps: /services/heat-pumps
-- Leak detection: /services/leak-detection
-- Demineralisation: /services/demineralisation
-- Oil boiler installs: /services/oil-boiler-installs
-- Plumbing & heating: /services/plumbing-heating
-- Drinking water: /services/drinking-water
+- [Power flushing](https://www.tmgplumbing.ie/services/power-flushing)
+- [Underfloor heating](https://www.tmgplumbing.ie/services/underfloor-heating)
+- [Heat pumps](https://www.tmgplumbing.ie/services/heat-pumps)
+- [Leak detection](https://www.tmgplumbing.ie/services/leak-detection)
+- [Demineralisation](https://www.tmgplumbing.ie/services/demineralisation)
+- [Oil boiler installs](https://www.tmgplumbing.ie/services/oil-boiler-installs)
+- [Plumbing & heating](https://www.tmgplumbing.ie/services/plumbing-heating)
+- [Drinking water](https://www.tmgplumbing.ie/services/drinking-water)
 
 ## Commercial
-- Overview: /commercial
-- Hotels, hospitals, schools & colleges, offices, industrial, facility
-  maintenance: /commercial/[sector]
+- [Overview](https://www.tmgplumbing.ie/commercial)
+- [Hotels](https://www.tmgplumbing.ie/commercial/hotels)
+- [Hospitals](https://www.tmgplumbing.ie/commercial/hospitals)
+- [Schools & colleges](https://www.tmgplumbing.ie/commercial/schools-colleges)
+- [Office buildings](https://www.tmgplumbing.ie/commercial/office-buildings)
+- [Industrial](https://www.tmgplumbing.ie/commercial/industrial)
+- [Pharmaceutical](https://www.tmgplumbing.ie/commercial/pharmaceutical)
+- [Data centres](https://www.tmgplumbing.ie/commercial/data-centres)
+- [Facility maintenance](https://www.tmgplumbing.ie/commercial/facility-maintenance)
 
 ## Local service-area pages
 Pages combining a service and a county (e.g. /power-flushing-waterford)
 exist to answer local searches; the canonical content for each service
 lives at its /services/[service] page.
 
+- [Power flushing Waterford](https://www.tmgplumbing.ie/power-flushing-waterford)
+- [Power flushing Wexford](https://www.tmgplumbing.ie/power-flushing-wexford)
+- [Power flushing Kilkenny](https://www.tmgplumbing.ie/power-flushing-kilkenny)
+- [Power flushing Tipperary](https://www.tmgplumbing.ie/power-flushing-tipperary)
+- [Leak detection Waterford](https://www.tmgplumbing.ie/leak-detection-waterford)
+- [Underfloor heating Waterford](https://www.tmgplumbing.ie/underfloor-heating-waterford)
+
 ## Other
-- About: /about
-- Blog: /blog
-- Contact / quote requests: /contact
+- [About](https://www.tmgplumbing.ie/about)
+- [Blog](https://www.tmgplumbing.ie/blog)
+- [Contact / quote requests](https://www.tmgplumbing.ie/contact)
