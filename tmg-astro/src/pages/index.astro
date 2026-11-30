@@ -163,7 +163,7 @@ const latest = (await getCollection('blog'))
         {sectors.map((c) => (
           <a href={c.href} class="group relative rounded-card overflow-hidden aspect-[4/3] bg-white/5">
             {sectorTiles[c.slug] && (
-              <Image src={sectorTiles[c.slug].src} alt="" widths={[300, 600]} sizes="(min-width: 1024px) 200px, 50vw" class="absolute inset-0 w-full h-full object-cover opacity-70 transition duration-300 group-hover:opacity-90 group-hover:scale-105" />
+              <Image src={sectorTiles[c.slug].src} alt={sectorTiles[c.slug].alt} widths={[300, 600]} sizes="(min-width: 1024px) 200px, 50vw" class="absolute inset-0 w-full h-full object-cover opacity-70 transition duration-300 group-hover:opacity-90 group-hover:scale-105" />
             )}
             <div class="absolute inset-0 bg-gradient-to-t from-navy/90 via-navy/30 to-transparent"></div>
             <p class="absolute left-3 bottom-3 right-3 text-white text-sm font-medium">{c.name} →</p>
@@ -227,7 +227,7 @@ const latest = (await getCollection('blog'))
       {latest.map((p) => (
         <a href={`/blog/${p.slug}`} class="group rounded-card bg-white border border-navy/10 overflow-hidden hover:border-orange">
           <div class="aspect-[16/10] overflow-hidden">
-            <Image src={coverOf(p).src} alt="" widths={[400, 700]} sizes="(min-width: 1024px) 360px, 100vw" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+            <Image src={coverOf(p).src} alt={coverOf(p).alt || p.data.title} widths={[400, 700]} sizes="(min-width: 1024px) 360px, 100vw" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
           </div>
           <div class="p-5">
             <p class="text-xs text-orange">{categoryOf(p.slug).name}</p>
