@@ -53,7 +53,7 @@ Some common signs your commercial heating system needs attention:
 - Heating takes longer than usual
 - Energy bills are rising unexpectedly
 
-We typically recommend **power flushing every 5 years** for commercial properties, or sooner if issues are evident.
+There is **no fixed interval** for commercial properties. We base it on the condition of the system: regular water testing shows when sludge, corrosion or scale is building up, so a flush can be planned before it causes problems rather than on a set timetable.
 
 ### Book a Commercial Power Flush with TMG Plumbing
 

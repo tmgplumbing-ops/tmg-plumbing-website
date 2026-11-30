@@ -73,7 +73,7 @@ While flushing your central heating system is a relatively straightforward proce
 
 ### How Often Should You Flush Your Central Heating System
 
-The frequency of flushing your central heating system depends on various factors, including the age of your system, water quality in your area, and the presence of any underlying issues. As a general guideline, it is recommended to flush your system every 5-10 years to maintain optimal performance. However, if you notice any signs of reduced efficiency or experience issues with your system, flushing may be necessary sooner.
+The frequency of flushing your central heating system depends on various factors, including the age of your system, water quality in your area, and the presence of any underlying issues. Rather than a fixed number of years, we recommend flushing when the condition of the system calls for it: signs of reduced efficiency, cold spots, noisy pipes, or a water test that shows a build-up of sludge or corrosion.
 
 Regular maintenance and inspections by a qualified professional can help determine the appropriate flushing schedule for your central heating system. They can assess the condition of your system, identify any potential issues, and recommend the best course of action to ensure its efficiency and longevity.
 

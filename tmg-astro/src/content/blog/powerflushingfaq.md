@@ -41,7 +41,7 @@ To discuss your requirements, please call us on 051 577089 or fill in our [conta
 
 ## How often should I get my heating system flushed?
 
-Depending on your heating system, we would recommend that you would power flush your system every 5 years. After the initial powerflush, an inhibitor is pumped into your heating system which helps to prevent sludge building up. We would recommend that you get your heating system checked one a year to make sure that it is working effectively and efficiently.
+There is no fixed interval. It depends on the condition of your system, so we recommend a power flush when a water test or the symptoms show it's needed, such as cold spots, noisy pipes or a system that's slow to heat up. Fitting a new boiler or heat pump is also a good time to flush. After the initial powerflush, an inhibitor is pumped into your heating system which helps to prevent sludge building up. We would recommend that you get your heating system checked one a year to make sure that it is working effectively and efficiently.
 
 ## Can underfloor heating be power flushed?
 
