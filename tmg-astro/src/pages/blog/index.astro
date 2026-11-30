@@ -34,7 +34,7 @@ const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
     <div class="mx-auto max-w-6xl px-4">
       <a href={`/blog/${featured.slug}`} class="group grid md:grid-cols-2 rounded-card overflow-hidden bg-white" data-post-cat={slugify(categoryOf(featured.slug).name)}>
         <div class="aspect-[16/10] md:aspect-auto md:h-[380px] overflow-hidden">
-          <Image src={coverOf(featured).src} alt="" widths={[640, 1000]} sizes="(min-width: 768px) 560px, 100vw" loading="eager" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+          <Image src={coverOf(featured).src} alt={coverOf(featured).alt || featured.data.title} widths={[640, 1000]} sizes="(min-width: 768px) 560px, 100vw" loading="eager" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
         </div>
         <div class="p-7 md:p-10 flex flex-col justify-center">
           <p class="text-xs text-orange uppercase tracking-wider">Latest · {categoryOf(featured.slug).name}</p>
@@ -54,7 +54,7 @@ const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
         return (
           <a href={`/blog/${post.slug}`} class="group flex flex-col rounded-card bg-white border border-navy/10 overflow-hidden hover:border-orange hover:shadow-lg transition" data-post-cat={slugify(cat.name)}>
             <div class="aspect-[16/10] overflow-hidden bg-mist">
-              <Image src={coverOf(post).src} alt="" widths={[400, 700]} sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
+              <Image src={coverOf(post).src} alt={coverOf(post).alt || post.data.title} widths={[400, 700]} sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" />
             </div>
             <div class="p-5 flex flex-col flex-1">
               <p class="text-xs text-orange">{cat.name}</p>
