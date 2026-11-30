@@ -42,7 +42,7 @@ const initials = (name: string) => name.split(/\s+/).map((w) => w[0]).slice(0, 2
           <button type="button" class="review-more hidden self-start mt-2 text-sm text-orange hover:underline">Read more</button>
           <figcaption class="mt-auto pt-5 flex items-center gap-3">
             {r.photoUri
-              ? <img src={r.photoUri} alt="" width="36" height="36" loading="lazy" referrerpolicy="no-referrer" class="w-9 h-9 rounded-full" />
+              ? <img src={r.photoUri} alt={r.author} width="36" height="36" loading="lazy" referrerpolicy="no-referrer" class="w-9 h-9 rounded-full" />
               : <span class="w-9 h-9 rounded-full bg-navy text-white text-xs font-medium flex items-center justify-center">{initials(r.author)}</span>}
             <span class="text-sm">
               {r.authorUri
